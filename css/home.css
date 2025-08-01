@@ -1,0 +1,193 @@
+.story-item {
+    background-color: #fff;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-header h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.section-menu {
+    display: flex;
+    gap: 15px;
+}
+
+.section-menu a {
+    text-decoration: none;
+    color: #666;
+    font-size: 1rem;
+}
+
+.section-menu a.active {
+    color: #ff5722;
+    font-weight: bold;
+}
+
+.section-menu a:hover {
+    color: #ff5722;
+}
+
+.book-card {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    margin: 10px 0;
+    position: relative;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.discount-tag {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #ff4d4f;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.book-title {
+    font-weight: bold;
+    font-size: 16px;
+    margin: 10px 0 5px;
+}
+
+.book-price {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #888;
+    font-size: 14px;
+    margin-right: 10px;
+}
+
+.new-price {
+    color: #32a3c9;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(100%);
+}
+
+.book-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+}
+
+.book-card img {
+    width: 100%;
+    height: auto;
+}
+
+.book-title {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #333;
+    margin: 10px 0 5px;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.book-price {
+    color: #32a3c9;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.discount-tag {
+    background-color: #32a3c9;
+    color: #fff;
+    font-size: 0.75rem;
+    border-radius: 50%;
+    padding: 10px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.book-rating {
+    color: #ffc107;
+    font-size: 0.85rem;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-header h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.section-menu {
+    display: flex;
+    gap: 15px;
+}
+
+.section-menu a {
+    text-decoration: none;
+    color: #666;
+    font-size: 1rem;
+}
+
+.section-menu a.active {
+    color: #32a3c9;
+    font-weight: bold;
+}
+
+.section-menu a:hover {
+    color: #32a3c9;
+}
+
+.category-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    margin: 10px 0;
+}
+
+.category-tabs a {
+    text-decoration: none;
+    color: #333;
+    padding: 10px 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-right: 10px;
+    margin-top: 5px;
+}
+
+.category-tabs a.active {
+    background-color: #32a3c9;
+    color: #fff;
+    border-color: #32a3c9;
+}

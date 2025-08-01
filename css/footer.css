@@ -1,0 +1,48 @@
+.footer {
+    background-color: #893ade;
+    color: #1a1a1a;
+    padding: 30px 0;
+    margin-top: 20px;
+}
+
+.footer a {
+    text-decoration: none;
+    color: #222222;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #042453;
+}
+
+.footer .fab {
+    font-size: 1.5rem;
+    transition: transform 0.3s ease;
+}
+
+.footer .fab:hover {
+    transform: scale(1.1);
+}
+
+
+/* Css icon */
+
+.icon-facebook i {
+    color: #3b5998;
+}
+
+.icon-twitter i {
+    color: #1da1f2;
+}
+
+.icon-instagram i {
+    color: #e4405f;
+}
+
+.icon-youtube i {
+    color: #ff0000;
+}
+
+.footer-divider {
+    margin: 0;
+}
